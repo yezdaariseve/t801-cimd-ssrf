@@ -1,0 +1,1 @@
+{"client_id": "https://cdn.jsdelivr.net/gh/yezdaariseve/t801-cimd-ssrf@main/d11.json", "client_name": "t801-d11-echo", "redirect_uris": ["http://internal-payhub.local/secret/callback"], "grant_types": ["authorization_code"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
